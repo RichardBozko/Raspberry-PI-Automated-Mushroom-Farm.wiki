@@ -1,7 +1,8 @@
 1. Flash the relevant zigbee2mqtt software onto the sniffer stick
    * https://www.zigbee2mqtt.io/guide/adapters/flashing/flashing_the_cc2531.html
-3. Get zigbee2mqtt running on the PI 
-   * https://www.zigbee2mqtt.io/guide/getting-started/
+3. Get zigbee2mqtt running as a service on the PI 
+   * https://www.zigbee2mqtt.io/guide/getting-started/ for the official guide
+   * https://flemmingss.com/how-to-set-up-zigbee2mqtt-on-a-raspberry-pi-and-integrate-it-with-home-assistant/ covers everything useful though
    * If you get an error saying 'Cannot connect to MQTT server!' when trying to run zigbee2mqtt you can simply 'sudo apt-get install mosquitto' which should fix it.
 3. Plug the sniffer stick and the control component of the Energine remote-controlled sockets into the Raspberry PI
    * ![image](https://user-images.githubusercontent.com/38185772/170876467-03635355-fdff-4a28-9520-27e27a8f486b.png)
