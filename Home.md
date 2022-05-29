@@ -6,7 +6,7 @@ A clear plastic box with a detachable lid into which holes are drilled to facili
 ## How does one automate this?
 The hardest thing to get right, and consequently the best thing to automate, is humidity. An automated chamber thus consists of a remotely-controlled humidifier and humidity sensors, where information from the latter is used to turn on the former when a low-enough humidity is detected.
 
-## The blue elephant in the room
-To get it out of the way, yes, this can be used to grow cubes, but it is frankly more trouble than it's worth. Shotgun fruiting chambers are best for mushrooms that don't mind growing out of bottles or 1L jars such as enoki or lion's mane.
+## The blue elephant in the room, or, What can be grown with this setup?
+To get it out of the way, yes, this can be used to grow cubes. No, I would not recommend it, for reasons of legality and efficiency alike. Shotgun fruiting chambers are best for mushrooms that don't mind growing out of bottles or 1L jars such as enoki or lion's mane.
 
 
