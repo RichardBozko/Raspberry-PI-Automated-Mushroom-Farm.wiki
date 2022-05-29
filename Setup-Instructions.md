@@ -10,7 +10,7 @@
    * ![image](https://user-images.githubusercontent.com/38185772/170876885-0f9b8b4e-6cd1-4f87-aedc-775f2518df09.png)
    * Growing some barely alive lion's mane in the above picture
 6. Run the code and keep it running via a crontab entry (sudo crontab -e)
-   * I personally use @reboot sudo python </path/to/the/program>
+   * I personally use **@reboot sudo python </path/to/the/program>**
 
 
 
