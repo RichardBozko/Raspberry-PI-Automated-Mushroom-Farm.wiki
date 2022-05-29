@@ -1,4 +1,4 @@
-The idea is to automate humidity regulation in a shotgun fruiting chamber for mushroom cultivation.
+The idea is to automate humidity regulation in a **shotgun fruiting chamber** for mushroom cultivation.
 
 # What is a shotgun fruiting chamber? 
 A clear plastic box with a detachable lid into which holes are drilled to facilitate fresh air exchange. The bottom of the box tends to be lined with a layer of _perlite_ or _vermiculite_ (these are minerals that are pretty good at getting and staying wet, thus helping keep the humidity high).
