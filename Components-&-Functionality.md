@@ -11,5 +11,5 @@
 
 
 # Functionality
-A single python program periodically checks whether the humidity data supplied by the sensors is below a certain threshold. Whenever a low enough humidity is detected, the remote-controlled socket is turn on for a short period of time during which it supplies power to the humidifier.
+A single python program periodically checks whether the humidity data supplied by the sensors is below a certain threshold. Whenever a low enough humidity is detected, the remote-controlled socket is turned on for a short period of time during which it supplies power to the humidifier.
 Sensors measure the humidity & broadcast its value via the zigbee protocol -> the sniffer stick picks up this data and stores it -> the Python program checks the humility values & signals the Energine remote control socket to turn on, supplying the humidifier with power for a set length of time.
